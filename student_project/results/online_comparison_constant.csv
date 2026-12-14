@@ -1,0 +1,5 @@
+Metric,Improved,Unchanged,Declined,Average change
+Accuracy,2,8,5,-0.030384615386666668
+Precision,5,5,5,-0.010832033606666664
+Recall,6,7,2,0.04916924034666668
+F1,5,5,5,-5.829666666667954e-06
